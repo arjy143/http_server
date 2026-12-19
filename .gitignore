@@ -10,3 +10,5 @@ CMakeCache.txt
 run.sh
 debug.sh
 build.sh
+.perf-lens/
+
